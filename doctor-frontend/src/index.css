@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: none !important; /* Remove any static bg so React's animated bg is visible */
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Optional: make input font look sharp across browsers */
+input, textarea, select, button {
+  font-family: inherit;
+}
+
+/* Optional: slightly larger baseline */
+html { font-size: 17px; }
+
+/* Remove blue webkit outline for better custom focus styles */
+input:focus, button:focus, textarea:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #1976d244;
+}
